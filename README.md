@@ -4,16 +4,7 @@
 
 <img align="center" src="profile-pics/2022-11-07_eyeball_pic/headshot_cropped.png" width="150px" />
 
-<h3>I'm Yongbeom, an Year 4 Computer Science student at the National University of Singapore.</h3>
-
-#### I'm interested in 🔥:
-- Everything Linux
-- Cloud
-- DevOps
-- Backend Development
-
-#### I'm currently learning 🌱:
-- Golang
+<h3>I'm Yongbeom, an Final Year Computer Science student at the National University of Singapore.</h3>
 
 <!-- <span align="center">
   <a href="mailto:yongbeom.kim@u.nus.edu">
