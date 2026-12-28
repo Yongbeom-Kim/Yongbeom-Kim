@@ -7,7 +7,7 @@ Note: I now develop on <a href="https://git.yongbeom.com/dernbu?tab=activity">gi
 
 <img align="center" src="profile-pics/2022-11-07_eyeball_pic/headshot_cropped.png" width="150px" />
 
-<h3>I'm Yongbeom, an Final Year Computer Science student at the National University of Singapore.</h3>
+<h3>Software Engineer at TikTok LIVE. Interested in... many things, really. I've been looking at developer tooling recently.</h3>
 
 <!-- <span align="center">
   <a href="mailto:yongbeom.kim@u.nus.edu">
