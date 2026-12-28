@@ -1,13 +1,15 @@
+## Hi, I'm Yongbeom 👋
 
-Note: I now develop on <a href="https://git.yongbeom.com/dernbu?tab=activity">git.yongbeom.com</a>, a self-hosted Forgejo instance.
+<img align="right" src="profile-pics/2022-11-07_eyeball_pic/headshot_cropped.png" width="120" alt="Yongbeom Kim" />
 
-<span align="center">
-  <h2>Hey There! 👋</h2>
-</span>
+I'm a frontend engineer at TikTok working on payments and web infrastructure. Outside work, I contribute to WebKit and build developer tools.
 
-<img align="center" src="profile-pics/2022-11-07_eyeball_pic/headshot_cropped.png" width="150px" />
+### Selected work
 
-<h3>Hi, I'm Yongbeom, a frontend engineer at TikTok working on payments and web infrastructure. Outside work, I contribute to WebKit and build developer tools, including BowerBird.</h3>
+- **WebKit** — I investigated how Safari handles [request headers after service worker fallback](https://github.com/WebKit/WebKit/pull/86348) and [HTTPS connections after proxy changes](https://github.com/WebKit/WebKit/pull/86629). I submitted patches and regression tests for both issues.
+- **[BowerBird](https://git.yongbeom.com/dernbu/BowerBird)** — I built a desktop app and CLI for running coding agents in parallel, each in its own Git worktree or Jujutsu workspace.
+
+Most of my development happens on [git.yongbeom.com](https://git.yongbeom.com/dernbu?tab=activity), my self-hosted Forgejo instance.
 
 <!-- <span align="center">
   <a href="mailto:yongbeom.kim@u.nus.edu">
