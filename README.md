@@ -1,5 +1,5 @@
 
-Note: I now develop on <a href="https://git.yongbeom.com/dernbu?tab=activity"> git.yongbeom.com </a>, a self-hosted Forgejo instance.
+Note: I now develop on <a href="https://git.yongbeom.com/dernbu?tab=activity">git.yongbeom.com</a>, a self-hosted Forgejo instance.
 
 <span align="center">
   <h2>Hey There! 👋</h2>
