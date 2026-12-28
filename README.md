@@ -2,7 +2,7 @@
 
 <img align="right" src="profile-pics/2022-11-07_eyeball_pic/headshot_cropped.png" width="120" alt="Yongbeom Kim" />
 
-I'm a frontend engineer at TikTok working on payments and web infrastructure. Outside work, I contribute to WebKit and build developer tools.
+I'm a frontend engineer at TikTok working on payments and web infrastructure. Outside work, I (try to) contribute to WebKit and build developer tools.
 
 ### Selected work
 
