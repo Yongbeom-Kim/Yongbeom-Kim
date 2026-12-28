@@ -7,7 +7,7 @@ Note: I now develop on <a href="https://git.yongbeom.com/dernbu?tab=activity">gi
 
 <img align="center" src="profile-pics/2022-11-07_eyeball_pic/headshot_cropped.png" width="150px" />
 
-<h3>Software engineer at TikTok. Interested in browser internals, web infrastructure and developer tooling. NUS Computer Science graduate.</h3>
+<h3>Hi, I'm Yongbeom, a frontend engineer at TikTok working on payments and web infrastructure. Outside work, I contribute to WebKit and build developer tools, including BowerBird.</h3>
 
 <!-- <span align="center">
   <a href="mailto:yongbeom.kim@u.nus.edu">
